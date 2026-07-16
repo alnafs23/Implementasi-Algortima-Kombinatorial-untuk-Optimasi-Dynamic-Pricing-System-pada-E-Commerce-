@@ -16,9 +16,9 @@ Riset & eksperimen komputasi yang menerapkan prinsip **kombinatorika (nCr & perm
 
 ## 🎯 Latar Belakang
 
-Platform e-commerce seperti Tokopedia, Shopee, dan Amazon perlu menyesuaikan harga ribuan produk secara **real-time** untuk merespons perubahan permintaan, stok, dan persaingan pasar. Menentukan kombinasi harga optimal antar produk merupakan **persoalan optimasi kombinatorial** dengan ruang pencarian yang tumbuh secara eksponensial — sehingga pendekatan *brute-force* menjadi tidak realistis untuk skenario berskala besar.
+Platform e-commerce seperti Tokopedia, Shopee, dan Amazon perlu menyesuaikan harga ribuan produk secara **real-time** untuk merespons perubahan permintaan, stok, dan persaingan pasar. Menentukan kombinasi harga optimal antar produk merupakan **persoalan optimasi kombinatorial** dengan ruang pencarian yang tumbuh secara eksponensial sehingga pendekatan *brute-force* menjadi tidak realistis untuk skenario berskala besar.
 
-Penelitian ini merancang dan menguji **algoritma kombinatorial berbasis heuristik** yang memanfaatkan prinsip kombinasi (nCr), struktur data *priority queue* (heap), dan *caching*, untuk menemukan kombinasi harga dengan pendapatan tertinggi — secara cepat dan skalabel.
+Penelitian ini merancang dan menguji **algoritma kombinatorial berbasis heuristik** yang memanfaatkan prinsip kombinasi (nCr), struktur data *priority queue* (heap), dan *caching*, untuk menemukan kombinasi harga dengan pendapatan tertinggi secara cepat dan skalabel.
 
 ---
 
